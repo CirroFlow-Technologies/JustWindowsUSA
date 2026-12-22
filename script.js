@@ -5,6 +5,34 @@ const year = document.querySelector("[data-year]");
 const quoteForms = document.querySelectorAll(".quote-card, .quote-form");
 const videoLoads = document.querySelectorAll(".video-load");
 
+// Vercel Web Analytics custom events. Never pass form contents such as names, phone
+// numbers, or emails here, and keep each event to two properties (the Pro plan limit).
+// Failures are swallowed so analytics can never interfere with a lead being sent.
+const trackEvent = (name, data) => {
+  try {
+    if (typeof window.va === "function") window.va("event", { name, data });
+  } catch {}
+};
+
+const linkPlacement = (link) => {
+  if (link.closest(".sticky-cta")) return "sticky bar";
+  if (link.closest(".site-header")) return "header";
+  if (link.closest(".hero, .page-hero")) return "hero";
+  if (link.closest(".footer")) return "footer";
+  return "page body";
+};
+
+document.addEventListener("click", (event) => {
+  const link = event.target instanceof Element ? event.target.closest("a[href]") : null;
+  if (!link) return;
+  const href = link.getAttribute("href");
+  if (href.startsWith("tel:")) {
+    trackEvent("Call Clicked", { placement: linkPlacement(link) });
+  } else if (href.endsWith("#quote")) {
+    trackEvent("Quote CTA Clicked", { placement: linkPlacement(link) });
+  }
+});
+
 if (year) {
   year.textContent = new Date().getFullYear();
 }
@@ -89,6 +117,7 @@ quoteForms.forEach((quoteForm) => {
 
   const formNote = quoteForm.querySelector("[data-form-note]");
   const submitBtn = quoteForm.querySelector("button[type=submit]");
+  const formName = quoteForm.classList.contains("quote-card") ? "home" : "contact";
 
   const clearFieldError = (event) => {
     const target = event.target;
@@ -157,7 +186,9 @@ quoteForms.forEach((quoteForm) => {
           "Thanks! We received your request and you'll hear from us shortly. For urgent questions call (440) 668-4065.";
       }
       quoteForm.reset();
+      trackEvent("Quote Submitted", { form: formName, services: data.project });
     } catch {
+      trackEvent("Quote Failed", { form: formName });
       if (formNote) {
         formNote.textContent =
           "Something went wrong. Please call us at (440) 668-4065 and we'll get you a quote right away.";
@@ -234,5 +265,6 @@ videoLoads.forEach((videoLoad) => {
     if (videoPoster) video.poster = videoPoster;
     video.innerHTML = `<source src="${videoSrc}" type="video/mp4">Your browser does not support the video tag.`;
     videoLoad.replaceWith(video);
+    trackEvent("Video Played");
   });
 });
