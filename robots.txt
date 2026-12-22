@@ -1,4 +1,4 @@
 ﻿User-agent: *
 Allow: /
 
-Sitemap: https://just-windows-usa.vercel.app/sitemap.xml
+Sitemap: https://www.justwindowsusa.com/sitemap.xml
