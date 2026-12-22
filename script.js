@@ -5,6 +5,12 @@ const year = document.querySelector("[data-year]");
 const quoteForms = document.querySelectorAll(".quote-card, .quote-form");
 const videoLoads = document.querySelectorAll(".video-load");
 
+// Defined in analytics.js, which ad blockers may stop from loading. Never pass form
+// contents such as names, phone numbers, or emails.
+const trackEvent = (name, params) => {
+  if (typeof window.trackEvent === "function") window.trackEvent(name, params);
+};
+
 if (year) {
   year.textContent = new Date().getFullYear();
 }
@@ -89,6 +95,7 @@ quoteForms.forEach((quoteForm) => {
 
   const formNote = quoteForm.querySelector("[data-form-note]");
   const submitBtn = quoteForm.querySelector("button[type=submit]");
+  const formName = quoteForm.classList.contains("quote-card") ? "home" : "contact";
 
   const clearFieldError = (event) => {
     const target = event.target;
@@ -157,7 +164,9 @@ quoteForms.forEach((quoteForm) => {
           "Thanks! We received your request and you'll hear from us shortly. For urgent questions call (440) 668-4065.";
       }
       quoteForm.reset();
+      trackEvent("generate_lead", { form_name: formName, service: data.project });
     } catch {
+      trackEvent("lead_form_error", { form_name: formName });
       if (formNote) {
         formNote.textContent =
           "Something went wrong. Please call us at (440) 668-4065 and we'll get you a quote right away.";
@@ -234,5 +243,6 @@ videoLoads.forEach((videoLoad) => {
     if (videoPoster) video.poster = videoPoster;
     video.innerHTML = `<source src="${videoSrc}" type="video/mp4">Your browser does not support the video tag.`;
     videoLoad.replaceWith(video);
+    trackEvent("video_play");
   });
 });
