@@ -3,7 +3,7 @@
   "trailingSlash": true,
   "redirects": [
     {
-      "source": "/(.*)",
+      "source": "/((?!google[0-9a-f]+).*)",
       "has": [{ "type": "host", "value": "just-windows-usa.vercel.app" }],
       "destination": "https://www.justwindowsusa.com/$1",
       "permanent": true
