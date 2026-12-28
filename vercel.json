@@ -2,11 +2,19 @@
   "cleanUrls": true,
   "trailingSlash": true,
   "redirects": [
+    {
+      "source": "/((?!google[0-9a-f]+).*)",
+      "has": [{ "type": "host", "value": "just-windows-usa\\.vercel\\.app" }],
+      "destination": "https://www.justwindowsusa.com/$1",
+      "permanent": true
+    },
     { "source": "/index.html", "destination": "/", "permanent": true },
     { "source": "/windows.html", "destination": "/windows/", "permanent": true },
     { "source": "/window-installation.html", "destination": "/window-installation/", "permanent": true },
     { "source": "/home-windows.html", "destination": "/home-windows/", "permanent": true },
     { "source": "/double-hung-windows.html", "destination": "/double-hung-windows/", "permanent": true },
+    { "source": "/casement-windows.html", "destination": "/casement-windows/", "permanent": true },
+    { "source": "/energy-efficient-windows.html", "destination": "/energy-efficient-windows/", "permanent": true },
     { "source": "/doors.html", "destination": "/doors/", "permanent": true },
     { "source": "/gallery.html", "destination": "/gallery/", "permanent": true },
     { "source": "/reviews.html", "destination": "/reviews/", "permanent": true },
@@ -19,6 +27,8 @@
     { "source": "/window-installation/", "destination": "/window-installation.html" },
     { "source": "/home-windows/", "destination": "/home-windows.html" },
     { "source": "/double-hung-windows/", "destination": "/double-hung-windows.html" },
+    { "source": "/casement-windows/", "destination": "/casement-windows.html" },
+    { "source": "/energy-efficient-windows/", "destination": "/energy-efficient-windows.html" },
     { "source": "/doors/", "destination": "/doors.html" },
     { "source": "/gallery/", "destination": "/gallery.html" },
     { "source": "/reviews/", "destination": "/reviews.html" },

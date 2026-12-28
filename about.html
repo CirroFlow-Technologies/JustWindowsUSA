@@ -1,4 +1,4 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="utf-8">
@@ -24,7 +24,7 @@
     <meta name="twitter:description" content="Learn about Just Windows USA, a family-owned window company in Mentor, OH for replacement windows, door installation, and local service since 1992.">
     <meta name="twitter:image" content="https://www.justwindowsusa.com/assets/og-card.jpg">
     <script>if("IntersectionObserver" in window)document.documentElement.classList.add("anim-ready")</script>
-    <link rel="stylesheet" href="/styles.min.css?v=7">
+    <link rel="stylesheet" href="/styles.min.css?v=8">
     <script defer src="/script.min.js?v=8"></script>
     <script defer src="/analytics.min.js?v=1"></script>
     <script>
@@ -32,30 +32,75 @@
     </script>
     <script defer src="/_vercel/insights/script.js"></script>
     <script type="application/ld+json">
-      {
-              "@context": "https://schema.org",
-              "@type": "HomeAndConstructionBusiness",
-              "name": "Just Windows USA",
-              "telephone": "+1-440-668-4065",
-              "url": "https://www.justwindowsusa.com/about/",
-              "areaServed": "Mentor, OH and surrounding communities",
-              "aggregateRating": {
-                      "@type": "AggregateRating",
-                      "ratingValue": "5.0",
-                      "reviewCount": "12"
-              },
-              "image": "https://www.justwindowsusa.com/assets/just-windows-logo-516w.webp",
-              "priceRange": "$$",
-              "address": {
-                      "@type": "PostalAddress",
-                      "streetAddress": "9300 Hamilton Drive",
-                      "addressLocality": "Mentor",
-                      "addressRegion": "OH",
-                      "postalCode": "44060",
-                      "addressCountry": "US"
-              },
-              "openingHours": "Mo-Sa 08:00-17:00"
-      }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": "https://www.justwindowsusa.com/#business",
+      "name": "Just Windows USA",
+      "url": "https://www.justwindowsusa.com/",
+      "telephone": "+1-440-668-4065",
+      "image": "https://www.justwindowsusa.com/assets/og-card.jpg",
+      "logo": "https://www.justwindowsusa.com/assets/just-windows-logo-516w.webp",
+      "priceRange": "$$",
+      "foundingDate": "1992",
+      "description": "Family and locally owned window and door company in Mentor, Ohio, installing replacement windows, entry doors, and patio doors.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "9300 Hamilton Drive",
+        "addressLocality": "Mentor",
+        "addressRegion": "OH",
+        "postalCode": "44060",
+        "addressCountry": "US"
+      },
+      "hasMap": "https://www.google.com/maps?cid=9932949268928182714",
+      "areaServed": {
+        "@type": "City",
+        "name": "Mentor",
+        "containedInPlace": {
+          "@type": "State",
+          "name": "Ohio"
+        }
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "08:00",
+        "closes": "17:00"
+      },
+      "sameAs": [
+        "https://www.facebook.com/JustWindowsUSA/",
+        "https://www.bbb.org/us/oh/mentor/profile/windows/just-windows-llc-0312-16004377",
+        "https://www.yelp.com/biz/just-windows-mentor-2"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.justwindowsusa.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About",
+          "item": "https://www.justwindowsusa.com/about/"
+        }
+      ]
+    }
+  ]
+}
     </script>
   </head>
   <body>
@@ -71,7 +116,7 @@
 
     <main id="main">
       <section class="page-hero">
-        <img src="/assets/gallery/just-windows-about-2.jpg" alt="Just Windows USA team at community event">
+        <img src="/assets/gallery/just-windows-usa-team-mentor-rocks-1600w.webp" srcset="/assets/gallery/just-windows-usa-team-mentor-rocks-800w.webp 800w, /assets/gallery/just-windows-usa-team-mentor-rocks-1600w.webp 1600w" sizes="100vw" alt="Just Windows USA team at community event" width="1600" height="1066" fetchpriority="high" decoding="async">
         <div class="container page-hero__content">
           <div class="breadcrumb"><a href="/">Home</a><span>/</span><span>About</span></div>
           <p class="eyebrow">About Just Windows USA</p>
@@ -91,7 +136,7 @@
             <p>The company works with respected product lines such as Polaris, ProVia, and Andersen, while keeping the buying process local and personal. That combination gives customers access to strong window and door options without losing the direct communication that matters during a home improvement project.</p>
           </div>
           <figure class="about-photo">
-            <img src="/assets/gallery/just-windows-about-2.jpg" alt="Just Windows USA team at community event">
+            <img loading="lazy" decoding="async" src="/assets/gallery/just-windows-usa-team-mentor-rocks-800w.webp" alt="Just Windows USA team at community event" width="800" height="533">
             <figcaption>Tom McPeek Jr. and Tony Lacobucci (Sales &amp; Installation Manager) at Mentor Rocks</figcaption>
           </figure>
         </div>
@@ -162,6 +207,14 @@
               <a href="https://www.bbb.org/us/oh/mentor/profile/windows/just-windows-llc-0312-16004377" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l7 3v6c0 5-3 8.4-7 11-4-2.6-7-6-7-11V5l7-3zm-1.2 13.6l5.2-5.2-1.4-1.4-3.8 3.8-1.6-1.6-1.4 1.4 3 3z"/></svg>BBB Profile</a>
               <a href="https://www.yelp.com/biz/just-windows-mentor-2" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.5 6.9 7-.1-5.2 4.6L18 21l-6-3.8L6 21l1.7-7.6L2.5 8.8l7 .1L12 2z"/></svg>Yelp Reviews</a>
             </div>
+            <p class="footer__title footer__title--sub">Window services</p>
+            <ul class="footer__links">
+              <li><a href="/window-installation/">Window installation</a></li>
+              <li><a href="/home-windows/">Home windows</a></li>
+              <li><a href="/double-hung-windows/">Double hung windows</a></li>
+              <li><a href="/casement-windows/">Casement windows</a></li>
+              <li><a href="/energy-efficient-windows/">Energy efficient windows</a></li>
+            </ul>
           </div>
         </div>
         <div class="footer__bottom">
