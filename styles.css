@@ -1357,7 +1357,7 @@ cite {
   color: var(--paper);
   background:
     linear-gradient(90deg, rgba(5, 22, 83, 0.92), rgba(5, 22, 83, 0.64)),
-    url("assets/gallery/just-windows-content-home-02-1920w-1-e1714687004282.webp") center/cover;
+    url("assets/gallery/craftsman-home-windows-entry-door-1600w.webp") center/cover;
 }
 
 .contact-section h2 {
@@ -1939,4 +1939,27 @@ cite {
     opacity: 1 !important;
     translate: none !important;
   }
+}
+
+.footer .footer__title--sub {
+  margin-top: 28px;
+}
+
+.feature-panel p a,
+.info-card p a,
+.text-link {
+  color: var(--blue-950);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.product-callout p a {
+  color: var(--yellow);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.feature-panel h2 ~ h2 {
+  margin-top: 28px;
 }
