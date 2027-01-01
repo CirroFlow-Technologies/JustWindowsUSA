@@ -82,7 +82,7 @@ const validateQuoteForm = (quoteForm) => {
     (!nameOk && nameField) ||
     (!phoneOk && phoneField) ||
     (!emailOk && emailField) ||
-    (!servicesOk && (servicePills || services[0])) ||
+    (!servicesOk && services[0]) ||
     null;
 
   return { missing, firstInvalid };

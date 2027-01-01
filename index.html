@@ -26,9 +26,9 @@
     <link rel="preload" href="/assets/gallery/craftsman-home-windows-entry-door-800w.webp" as="image" media="(max-width: 700px)" fetchpriority="high">
     <link rel="preload" href="/assets/gallery/home-exterior-new-windows-1600w.webp" as="image" imagesrcset="/assets/gallery/home-exterior-new-windows-800w.webp 800w, /assets/gallery/home-exterior-new-windows-1600w.webp 1600w" imagesizes="100vw" media="(min-width: 701px)" fetchpriority="high">
     <script>if("IntersectionObserver" in window)document.documentElement.classList.add("anim-ready")</script>
-    <link rel="stylesheet" href="/styles.min.css?v=8">
-    <script defer src="/script.min.js?v=8"></script>
-    <script defer src="/analytics.min.js?v=1"></script>
+    <link rel="stylesheet" href="/styles.min.css?v=9">
+    <script defer src="/script.min.js?v=9"></script>
+    <script defer src="/analytics.min.js?v=2"></script>
     <script>
       window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
     </script>
@@ -111,7 +111,7 @@
 
       <nav class="nav container" aria-label="Primary navigation">
         <a class="brand" href="/" aria-label="Just Windows USA home">
-          <img src="/assets/just-windows-logo-516w.webp" alt="Just Windows USA logo" width="258" height="92">
+          <img src="/assets/just-windows-logo-516w.webp" srcset="/assets/just-windows-logo-380w.webp 380w, /assets/just-windows-logo-516w.webp 520w" sizes="(max-width: 640px) 190px, 226px" alt="Just Windows USA logo" width="258" height="92">
         </a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu"><span class="sr-only">Open menu</span><svg viewBox="0 0 44 44" width="44" height="44" aria-hidden="true" fill="none"><rect x="0.5" y="0.5" width="43" height="43" rx="8" fill="white" stroke="#d7deea"/><line x1="11" y1="15" x2="33" y2="15" stroke="#051653" stroke-width="2" stroke-linecap="round"/><line x1="11" y1="22" x2="33" y2="22" stroke="#051653" stroke-width="2" stroke-linecap="round"/><line x1="11" y1="29" x2="33" y2="29" stroke="#051653" stroke-width="2" stroke-linecap="round"/></svg></button>
         <div class="nav-menu" id="nav-menu">
@@ -164,8 +164,8 @@
               Email
               <input type="email" name="email" autocomplete="email" required>
             </label>
-            <p class="form-label" id="services-label">Services needed <span aria-hidden="true">*</span></p>
-            <div class="service-pills" role="group" aria-labelledby="services-label" aria-required="true">
+            <p class="form-label" id="services-label">Services needed <span aria-hidden="true">*</span><span class="sr-only">(required)</span></p>
+            <div class="service-pills" role="group" aria-labelledby="services-label">
               <label class="service-pill"><input type="checkbox" name="services" value="Windows"><span>Windows</span></label>
               <label class="service-pill"><input type="checkbox" name="services" value="Doors"><span>Doors</span></label>
               <label class="service-pill"><input type="checkbox" name="services" value="Siding"><span>Siding</span></label>
@@ -210,7 +210,7 @@
           <div class="service-grid">
             <article class="service-card">
               <div class="service-card__photo">
-                <img loading="lazy" decoding="async" src="/assets/gallery/colonial-home-double-hung-windows-800w.webp" alt="Two story gray colonial home with new double hung windows" width="800" height="600">
+                <img loading="lazy" decoding="async" src="/assets/gallery/colonial-home-double-hung-windows-800w.webp" srcset="/assets/gallery/colonial-home-double-hung-windows-480w.webp 480w, /assets/gallery/colonial-home-double-hung-windows-680w.webp 680w, /assets/gallery/colonial-home-double-hung-windows-800w.webp 800w" sizes="(max-width: 640px) calc(100vw - 30px), (max-width: 980px) calc(50vw - 32px), 371px" alt="Two story gray colonial home with new double hung windows" width="800" height="600">
               </div>
               <h3>Replacement windows and home windows</h3>
               <p>
@@ -221,7 +221,7 @@
             </article>
             <article class="service-card">
               <div class="service-card__photo">
-                <img loading="lazy" decoding="async" src="/assets/gallery/white-brick-home-black-windows-800w.webp" alt="White brick home with black trimmed windows and tall columns" width="720" height="960">
+                <img loading="lazy" decoding="async" src="/assets/gallery/white-brick-home-black-windows-card-720w.webp" srcset="/assets/gallery/white-brick-home-black-windows-card-480w.webp 480w, /assets/gallery/white-brick-home-black-windows-card-720w.webp 720w" sizes="(max-width: 640px) calc(100vw - 30px), (max-width: 980px) calc(50vw - 32px), 371px" alt="White brick home with black trimmed windows and tall columns" width="720" height="480">
               </div>
               <h3>Entry doors, patio doors, and replacement doors</h3>
               <p>
@@ -231,7 +231,7 @@
             </article>
             <article class="service-card">
               <div class="service-card__photo">
-                <img loading="lazy" decoding="async" src="/assets/gallery/stucco-home-windows-entry-door-800w.webp" alt="Large stucco home with updated windows and a double entry door" width="800" height="600">
+                <img loading="lazy" decoding="async" src="/assets/gallery/stucco-home-windows-entry-door-800w.webp" srcset="/assets/gallery/stucco-home-windows-entry-door-480w.webp 480w, /assets/gallery/stucco-home-windows-entry-door-680w.webp 680w, /assets/gallery/stucco-home-windows-entry-door-800w.webp 800w" sizes="(max-width: 640px) calc(100vw - 30px), (max-width: 980px) calc(50vw - 32px), 371px" alt="Large stucco home with updated windows and a double entry door" width="800" height="600">
               </div>
               <h3>Window and door replacement quotes</h3>
               <p>
@@ -426,7 +426,7 @@
             </p>
           </div>
           <div class="testimonial">
-            <div class="stars" aria-label="5 star review">
+            <div class="stars" role="img" aria-label="5 star review">
               <span></span><span></span><span></span><span></span><span></span>
             </div>
             <blockquote>
@@ -471,7 +471,7 @@
       <div class="container">
         <div class="footer__grid">
           <div class="footer__brand">
-            <img loading="lazy" decoding="async" src="/assets/just-windows-logo-516w.webp" alt="Just Windows USA logo" width="210" height="75">
+            <img loading="lazy" decoding="async" src="/assets/just-windows-logo-516w.webp" srcset="/assets/just-windows-logo-380w.webp 380w, /assets/just-windows-logo-516w.webp 520w" sizes="210px" alt="Just Windows USA logo" width="210" height="75">
             <p>Window, patio door, and entry door specialists serving Mentor, OH and surrounding communities.</p>
             <iframe class="footer__map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d47704.64106365602!2d-81.46565005136715!3d41.64407200000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8831a5f5d43dcc97%3A0x89d8ecbbaa70b9ba!2sJust%20Windows!5e0!3m2!1sen!2sus!4v1785773099056!5m2!1sen!2sus" width="400" height="300" style="border:0;" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="Just Windows USA location map"></iframe>
           </div>
