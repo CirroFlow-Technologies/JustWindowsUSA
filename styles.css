@@ -445,6 +445,11 @@ h3 {
   transition: background 150ms ease, border-color 150ms ease;
 }
 
+.service-pill input:focus-visible + span {
+  outline: 3px solid var(--blue-950);
+  outline-offset: 2px;
+}
+
 .service-pill input:checked + span {
   background: var(--yellow);
   border-color: var(--blue-950);

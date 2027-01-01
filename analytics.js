@@ -97,7 +97,7 @@
     box.setAttribute('role', 'region');
     box.setAttribute('aria-label', 'Cookie notice');
     box.innerHTML = '<p>We use cookies to understand how visitors use this site. <a href="' + PRIVACY_URL +
-      '">Learn more</a></p><button type="button" data-consent="declined">Decline</button>' +
+      '">Read our privacy policy</a></p><button type="button" data-consent="declined">Decline</button>' +
       '<button type="button" data-consent="accepted">Accept</button>';
     box.addEventListener('click', function (e) {
       var button = e.target.closest('[data-consent]');
